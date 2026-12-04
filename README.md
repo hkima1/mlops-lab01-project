@@ -1,0 +1,2 @@
+# mlops-lab01-project
+ Thisrepository demonstratesthesetupofanMLproject, includingGitHubrepositoryinitialization,Python virtualenvironmentcreation,pre-commithooksconfigurationforlintingandtesting,andGit trackingforversioncontrol
